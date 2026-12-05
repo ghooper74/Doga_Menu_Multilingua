@@ -11248,6 +11248,42 @@
       "category": "white",
       "wine_section": "white_other",
       "price": "26 €"
+    },
+    {
+      "id": "civetta-brava-torre-civette",
+      "name": "Civetta Brava",
+      "producer": "Torre Civette",
+      "category": "red",
+      "wine_section": "red_other",
+      "type": {
+        "it": "Toscana Rosso IGT",
+        "en": "Toscana Rosso IGT",
+        "de": "Toscana Rosso IGT",
+        "fr": "Toscana Rosso IGT",
+        "es": "Toscana Rosso IGT",
+        "pl": "Toscana Rosso IGT",
+        "ru": "Toscana Rosso IGT",
+        "zh": "Toscana Rosso IGT",
+        "ja": "Toscana Rosso IGT",
+        "nl": "Toscana Rosso IGT",
+        "nl-BE": "Toscana Rosso IGT"
+      },
+      "origin": {
+        "it": "Pian d’Alma, Scarlino, Toscana",
+        "en": "Pian d’Alma, Scarlino, Toscana",
+        "de": "Pian d’Alma, Scarlino, Toscana",
+        "fr": "Pian d’Alma, Scarlino, Toscana",
+        "es": "Pian d’Alma, Scarlino, Toscana",
+        "pl": "Pian d’Alma, Scarlino, Toscana",
+        "ru": "Pian d’Alma, Scarlino, Toscana",
+        "zh": "Pian d’Alma, Scarlino, Toscana",
+        "ja": "Pian d’Alma, Scarlino, Toscana",
+        "nl": "Pian d’Alma, Scarlino, Toscana",
+        "nl-BE": "Pian d’Alma, Scarlino, Toscana"
+      },
+      "grapes": "Syrah, Cabernet Sauvignon",
+      "serving_temperature": "16–18 °C",
+      "price": "32 €"
     }
   ],
   "drinks": [
